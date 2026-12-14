@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "I'm at 3% because you used my flashlight to look for me. Twice. I was in your hand."
+LINE = "I'm at 3% because you used my flashlight to look for me \u2014 twice \u2014 while I was in your hand."
 
 
 def main() -> None:
